@@ -15,7 +15,7 @@ Paper used: 10.3390/publications4040030 (CC BY 4.0, ORCID 0000-0002-8689-4935).
 5. grant 0 -> PAID
 6. same paper on grant 1 -> PAPER_ALREADY_PAID_BY_THIS_FUNDER
 7. refund grant 1 early -> CLAIM_WINDOW_STILL_OPEN
-8. refund grant 1 after the window -> REFUNDED
+8. open grant 2 (300 s), refund it after 15 minutes -> REFUNDED
 
 ## Live contract (demo_mode = false)
 The same 2016 paper -> REJECTED_PUBLISHED_BEFORE_GRANT.
